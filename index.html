@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>来福量化 | 龙回策略</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'PingFang SC','Microsoft YaHei',sans-serif;background:#060d17;color:#c8ccd4;line-height:1.6}
+.hero{background:linear-gradient(135deg,#0a1628 0%,#0d1f3c 50%,#0f1a2e 100%);padding:100px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 50%,rgba(0,229,255,0.03) 0%,transparent 60%);animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.hero h1{font-size:48px;font-weight:700;letter-spacing:4px;background:linear-gradient(90deg,#00e5ff,#7c6ff7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative}
+.hero p{font-size:18px;color:#5a6a80;margin-top:16px;letter-spacing:2px;position:relative}
+.hero .tagline{margin-top:32px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
+.tag{border:1px solid rgba(0,229,255,.15);border-radius:20px;padding:6px 20px;font-size:13px;color:#8a9ab0;letter-spacing:1px}
+.section{padding:80px 24px;max-width:1100px;margin:0 auto}
+.section h2{font-size:28px;font-weight:600;margin-bottom:40px;text-align:center;letter-spacing:2px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#0a1628;border:1px solid rgba(0,229,255,.06);border-radius:12px;padding:32px;transition:border-color .3s}
+.card:hover{border-color:rgba(0,229,255,.15)}
+.card h3{font-size:18px;color:#00e5ff;margin-bottom:12px}
+.card p{font-size:14px;color:#8a9ab0;line-height:1.8}
+.card .stat{font-size:36px;font-weight:700;color:#00dc78;margin:16px 0 8px}
+.card .stat-label{font-size:12px;color:#5a6a80}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.feature{text-align:center;padding:24px}
+.feature .icon{font-size:40px;margin-bottom:12px}
+.feature h4{font-size:15px;color:#c8ccd4;margin-bottom:8px}
+.feature p{font-size:13px;color:#5a6a80}
+.footer{text-align:center;padding:40px 24px;border-top:1px solid rgba(255,255,255,.03);color:#3a4a60;font-size:13px}
+.footer a{color:#5a6a80;text-decoration:none}
+.footer a:hover{color:#00e5ff}
+@media(max-width:768px){.hero h1{font-size:32px}.hero p{font-size:14px}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <h1>来 福 量 化</h1>
+  <p>数据驱动的 A 股量化策略研发</p>
+  <div class="tagline">
+    <span class="tag">龙回V27</span>
+    <span class="tag">攻守双驱V1</span>
+    <span class="tag">微光AI智能体</span>
+    <span class="tag">vipdoc全量回测</span>
+  </div>
+</section>
+
+<section class="section">
+  <h2>核心策略</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>龙回V27 · 动量回调</h3>
+      <p>涨停启动 → 缩量洗盘 → 信号确认入场。14条入场过滤 + 7级出场规则，移动止盈 + 分层冷却。大盘红绿灯择时，持仓不重吸机制。</p>
+      <div class="stat">50-60%</div>
+      <div class="stat-label">次日2%达标率</div>
+    </div>
+    <div class="card">
+      <h3>攻守双驱V1 · 旗舰策略</h3>
+      <p>动量回调（攻）+ 低波稳健（守），市场评分自动分配权重。强市动量60%低波40%，弱市低波100%，极端空仓。</p>
+      <div class="stat">+131%</div>
+      <div class="stat-label">总收益 · PF=2.64 · 回撤20.5%</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <h2>技术栈</h2>
+  <div class="features">
+    <div class="feature">
+      <div class="icon">📊</div>
+      <h4>全量数据</h4>
+      <p>通达信 vipdoc 9200+ 只A股日线</p>
+    </div>
+    <div class="feature">
+      <div class="icon">⚡</div>
+      <h4>实时行情</h4>
+      <p>同花顺问财 + 新浪 + 腾讯 API</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🤖</div>
+      <h4>微光智能体</h4>
+      <p>自主观察 · 假设验证 · 自我进化</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🔬</div>
+      <h4>无偏回测</h4>
+      <p>全量股票 + 日线级模拟 + 无幸存者偏差</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>2026 来福量化 · 数据驱动交易决策</p>
+  <p style="margin-top:8px">本站仅供学习参考，不构成投资建议</p>
+</footer>
+
+</body>
+</html>
